@@ -1,3 +1,4 @@
+import dns from "node:dns";
 import { MongoClient, type Db } from "mongodb";
 
 export const COLLECTIONS = {
@@ -23,12 +24,7 @@ export function getClient(): Promise<MongoClient> {
   }
 
   if (!globalThis.__mongoClientPromise) {
-    const client = new MongoClient(uri, {
-      appName: "portfolio",
-      // Campos `undefined` são omitidos em vez de virarem `null`
-      ignoreUndefined: true,
-    });
-    globalThis.__mongoClientPromise = client.connect().catch((error) => {
+    globalThis.__mongoClientPromise = connect(uri).catch((error) => {
       // Não deixa uma falha de conexão "presa" no cache
       globalThis.__mongoClientPromise = undefined;
       throw error;
@@ -36,6 +32,32 @@ export function getClient(): Promise<MongoClient> {
   }
 
   return globalThis.__mongoClientPromise;
+}
+
+function createClient(uri: string) {
+  return new MongoClient(uri, {
+    appName: "portfolio",
+    // Campos `undefined` são omitidos em vez de virarem `null`
+    ignoreUndefined: true,
+  });
+}
+
+/**
+ * URIs `mongodb+srv://` dependem de uma consulta DNS SRV. Em algumas redes locais
+ * (ex.: roteador anunciando DNS IPv6 link-local), o resolvedor do Node recusa essa
+ * consulta (`querySrv ECONNREFUSED`) mesmo com o DNS do sistema funcionando.
+ * Nesse caso, tenta de novo usando resolvedores públicos.
+ */
+async function connect(uri: string): Promise<MongoClient> {
+  try {
+    return await createClient(uri).connect();
+  } catch (error) {
+    const syscall = (error as { syscall?: string } | null)?.syscall;
+    if (syscall !== "querySrv") throw error;
+    console.warn("[db] Falha na consulta DNS SRV; tentando novamente com DNS público.");
+    dns.setServers(["1.1.1.1", "8.8.8.8", ...dns.getServers()]);
+    return createClient(uri).connect();
+  }
 }
 
 export async function getDb(): Promise<Db> {

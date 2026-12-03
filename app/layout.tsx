@@ -25,7 +25,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const DESCRIPTION =
-  "Gabriel Barbosa, Software Engineer em Porto Alegre com mais de 5 anos construindo aplicações web, mobile e serviços back-end com React, Next.js, React Native, TypeScript, Java e Python.";
+  "Gabriel Barbosa, Software Engineer em Porto Alegre com mais de 6 anos construindo aplicações web, mobile e serviços back-end com React, Next.js, React Native, TypeScript, Java e Python.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -82,7 +82,6 @@ const personJsonLd = {
   alternateName: "Gabriel Barbosa",
   url: SITE_URL,
   jobTitle: "Software Engineer",
-  worksFor: { "@type": "Organization", name: "ATF Credit" },
   address: {
     "@type": "PostalAddress",
     addressLocality: "Porto Alegre",

@@ -149,15 +149,15 @@ export const dictionaries: Record<Lang, Dictionary> = {
       language: "Idioma",
     },
     hero: {
-      available: "Disponível para novas oportunidades",
+      available: "Disponível para início imediato",
       role: "Software Engineer",
       summary:
-        "Mais de 5 anos construindo aplicações web e mobile com React, Next.js, React Native e TypeScript. Hoje cuido da arquitetura do Internet Banking da ATF Credit e atuo também no back-end, com serviços em Java e Python.",
+        "Mais de 6 anos construindo aplicações web e mobile com React, Next.js, React Native e TypeScript. Na ATF Credit, montei do zero o front-end do Internet Banking e atuei também no back-end, com serviços em Java e Python.",
       ctaPrimary: "Ver projetos",
       ctaSecondary: "Fale comigo",
       location: "Porto Alegre, Brasil",
       stats: [
-        { value: "5+", label: "anos de experiência" },
+        { value: "6+", label: "anos de experiência" },
         { value: "20+", label: "projetos em produção" },
         { value: "10+", label: "clientes e marcas atendidos" },
         { value: "Pix · TED", label: "fluxos bancários críticos" },
@@ -167,8 +167,8 @@ export const dictionaries: Record<Lang, Dictionary> = {
       label: "Sobre",
       title: "Engenharia com foco em produto, da interface ao serviço.",
       paragraphs: [
-        "Sou Software Engineer com **mais de 5 anos** de experiência construindo e evoluindo aplicações web e mobile. Minha base é o front-end (**React, Next.js, React Native e TypeScript**), com atuação em arquitetura, micro front-ends e governança técnica.",
-        "Na **ATF Credit**, montei toda a infraestrutura de front-end do Internet Banking e das aplicações mobile, e desenvolvi os principais fluxos da plataforma — autenticação, **Pix, TED, transferências e limites** de transação. Também atuo no back-end com **Java e Python**, onde desenvolvi um serviço de comunicação para e-mails, notificações e códigos OTP.",
+        "Sou Software Engineer com **mais de 6 anos** de experiência construindo e evoluindo aplicações web e mobile. Minha base é o front-end (**React, Next.js, React Native e TypeScript**), com atuação em arquitetura, micro front-ends e governança técnica.",
+        "Na **ATF Credit**, montei do zero a infraestrutura de front-end do Internet Banking e das aplicações mobile, e desenvolvi os principais fluxos da plataforma — autenticação, **Pix, TED, transferências e limites** de transação. Também atuei no back-end com **Java e Python**, onde desenvolvi um serviço de comunicação para e-mails, notificações e códigos OTP. Em projetos pessoais, desenvolvo aplicações full stack com **NestJS, FastAPI, PostgreSQL, Redis e Docker**.",
         "Gosto de decisões técnicas bem fundamentadas, código legível e times que compartilham conhecimento. Por isso, code review e boas práticas fazem parte do meu dia a dia.",
       ],
       howIWork: "Como eu trabalho",
@@ -329,15 +329,15 @@ export const dictionaries: Record<Lang, Dictionary> = {
       language: "Language",
     },
     hero: {
-      available: "Open to new opportunities",
+      available: "Available to start immediately",
       role: "Software Engineer",
       summary:
-        "5+ years building web and mobile applications with React, Next.js, React Native and TypeScript. I currently own the front-end architecture of ATF Credit's Internet Banking and also work on the back-end, building services in Java and Python.",
+        "6+ years building web and mobile applications with React, Next.js, React Native and TypeScript. At ATF Credit, I built the Internet Banking front-end from scratch and also worked on the back-end, building services in Java and Python.",
       ctaPrimary: "View projects",
       ctaSecondary: "Get in touch",
       location: "Porto Alegre, Brazil",
       stats: [
-        { value: "5+", label: "years of experience" },
+        { value: "6+", label: "years of experience" },
         { value: "20+", label: "projects in production" },
         { value: "10+", label: "clients and brands served" },
         { value: "Pix · TED", label: "critical banking flows" },
@@ -347,8 +347,8 @@ export const dictionaries: Record<Lang, Dictionary> = {
       label: "About",
       title: "Product-minded engineering, from interface to service.",
       paragraphs: [
-        "I'm a Software Engineer with **5+ years** of experience building and evolving web and mobile applications. My foundation is front-end (**React, Next.js, React Native and TypeScript**), with hands-on work in architecture, micro front-ends and technical governance.",
-        "At **ATF Credit**, I built the entire front-end infrastructure of the Internet Banking platform and its mobile apps, and developed the platform's core flows — authentication, **Pix, TED, transfers and transaction limits**. I also work on the back-end with **Java and Python**, where I built a communication service for emails, notifications and OTP codes.",
+        "I'm a Software Engineer with **6+ years** of experience building and evolving web and mobile applications. My foundation is front-end (**React, Next.js, React Native and TypeScript**), with hands-on work in architecture, micro front-ends and technical governance.",
+        "At **ATF Credit**, I built the front-end infrastructure of the Internet Banking platform and its mobile apps from scratch, and developed the platform's core flows — authentication, **Pix, TED, transfers and transaction limits**. I also worked on the back-end with **Java and Python**, where I built a communication service for emails, notifications and OTP codes. In personal projects, I build full stack applications with **NestJS, FastAPI, PostgreSQL, Redis and Docker**.",
         "I value well-reasoned technical decisions, readable code and teams that share knowledge, which is why code review and engineering best practices are part of my daily routine.",
       ],
       howIWork: "How I work",
@@ -509,15 +509,15 @@ export const dictionaries: Record<Lang, Dictionary> = {
       language: "Idioma",
     },
     hero: {
-      available: "Disponible para nuevas oportunidades",
+      available: "Disponible para empezar de inmediato",
       role: "Software Engineer",
       summary:
-        "Más de 5 años construyendo aplicaciones web y mobile con React, Next.js, React Native y TypeScript. Hoy me encargo de la arquitectura del Internet Banking de ATF Credit y también trabajo en el back-end, con servicios en Java y Python.",
+        "Más de 6 años construyendo aplicaciones web y mobile con React, Next.js, React Native y TypeScript. En ATF Credit, armé desde cero el front-end del Internet Banking y también trabajé en el back-end, con servicios en Java y Python.",
       ctaPrimary: "Ver proyectos",
       ctaSecondary: "Hablemos",
       location: "Porto Alegre, Brasil",
       stats: [
-        { value: "5+", label: "años de experiencia" },
+        { value: "6+", label: "años de experiencia" },
         { value: "20+", label: "proyectos en producción" },
         { value: "10+", label: "clientes y marcas atendidos" },
         { value: "Pix · TED", label: "flujos bancarios críticos" },
@@ -527,8 +527,8 @@ export const dictionaries: Record<Lang, Dictionary> = {
       label: "Sobre mí",
       title: "Ingeniería con foco en producto, de la interfaz al servicio.",
       paragraphs: [
-        "Soy Software Engineer con **más de 5 años** de experiencia construyendo y evolucionando aplicaciones web y mobile. Mi base es el front-end (**React, Next.js, React Native y TypeScript**), con experiencia en arquitectura, micro front-ends y gobernanza técnica.",
-        "En **ATF Credit**, armé toda la infraestructura de front-end del Internet Banking y de las aplicaciones mobile, y desarrollé los principales flujos de la plataforma — autenticación, **Pix, TED, transferencias y límites** de transacción. También trabajo en el back-end con **Java y Python**, donde desarrollé un servicio de comunicación para e-mails, notificaciones y códigos OTP.",
+        "Soy Software Engineer con **más de 6 años** de experiencia construyendo y evolucionando aplicaciones web y mobile. Mi base es el front-end (**React, Next.js, React Native y TypeScript**), con experiencia en arquitectura, micro front-ends y gobernanza técnica.",
+        "En **ATF Credit**, armé desde cero la infraestructura de front-end del Internet Banking y de las aplicaciones mobile, y desarrollé los principales flujos de la plataforma — autenticación, **Pix, TED, transferencias y límites** de transacción. También trabajé en el back-end con **Java y Python**, donde desarrollé un servicio de comunicación para e-mails, notificaciones y códigos OTP. En proyectos personales, desarrollo aplicaciones full stack con **NestJS, FastAPI, PostgreSQL, Redis y Docker**.",
         "Me gustan las decisiones técnicas bien fundamentadas, el código legible y los equipos que comparten conocimiento. Por eso el code review y las buenas prácticas forman parte de mi día a día.",
       ],
       howIWork: "Cómo trabajo",
